@@ -10,4 +10,5 @@
         }
     }
 
+今回は true, false で許可と禁止を設定しているが、場合によっては権限レベルのような数値で指定することもできる。
 参照: [Firebase Database Security Rules API](https://firebase.google.com/docs/reference/security/database/)
