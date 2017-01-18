@@ -10,4 +10,4 @@
         }
     }
 
-[Firebase Database Security Rules API](https://firebase.google.com/docs/reference/security/database/)
+参照: [Firebase Database Security Rules API](https://firebase.google.com/docs/reference/security/database/)
